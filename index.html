@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Year Reset Kit 2027 — Printable Planner Bundle</title>
+  <meta name="description" content="The New Year Reset Kit 2027 is a printable planner PDF bundle: vision workbook, goal setting, 90-day plan, habit trackers and daily + weekly planners. Instant download, print at home, $9.">
+  <meta name="theme-color" content="#f7f2e9">
+
+  <!-- Open Graph — replace example.com with your live domain after deploying -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="New Year Reset Kit 2027 — Make 2027 the year that actually happens.">
+  <meta property="og:description" content="A printable planner PDF bundle: vision workbook, goal setting, 90-day plan, habit trackers and planners. Instant download, print at home. $9.">
+  <meta property="og:image" content="https://example.com/assets/cover.png">
+  <meta property="og:url" content="https://example.com/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="New Year Reset Kit 2027">
+  <meta name="twitter:description" content="Printable planner PDF bundle. Instant download, print at home. $9.">
+  <meta name="twitter:image" content="https://example.com/assets/cover.png">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --paper: #f7f2e9;
+      --paper-raised: #fffdf8;
+      --ink: #1e2622;
+      --ink-soft: #55605a;
+      --line: #e3dccd;
+      --teal: #0e6b60;
+      --teal-deep: #0a4f47;
+      --teal-tint: #e2eeea;
+      --radius: 14px;
+      --max: 1080px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.6;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: var(--teal); }
+    h1, h2, h3 { font-family: 'Fraunces', Georgia, serif; font-weight: 600; line-height: 1.15; text-wrap: balance; }
+    h1 { font-size: clamp(2.1rem, 5.5vw, 3.4rem); letter-spacing: -0.015em; }
+    h2 { font-size: clamp(1.5rem, 3.2vw, 2.1rem); letter-spacing: -0.01em; }
+    p { text-wrap: pretty; }
+    :focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; border-radius: 4px; }
+
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+    section { padding: 72px 0; }
+    .kicker {
+      font-size: 0.8rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--teal); margin-bottom: 12px;
+    }
+    .section-head { max-width: 620px; margin-bottom: 40px; }
+    .section-head p { color: var(--ink-soft); margin-top: 10px; }
+
+    .btn {
+      display: inline-block; background: var(--teal); color: #fff;
+      font-weight: 600; font-size: 1rem; text-decoration: none;
+      padding: 16px 32px; border-radius: 999px; border: none; cursor: pointer;
+      min-height: 48px; transition: background .18s ease, transform .18s ease;
+    }
+    .btn:hover { background: var(--teal-deep); transform: translateY(-1px); }
+    .btn-ghost {
+      background: transparent; color: var(--teal);
+      border: 1.5px solid var(--teal);
+    }
+    .btn-ghost:hover { background: var(--teal-tint); color: var(--teal-deep); }
+
+    /* Header */
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(247, 242, 233, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 0;
+    }
+    .brand { font-family: 'Fraunces', serif; font-weight: 600; font-size: 1.05rem; text-decoration: none; color: var(--ink); }
+    .brand span { color: var(--teal); }
+    .nav-links { display: flex; gap: 24px; list-style: none; align-items: center; }
+    .nav-links a { text-decoration: none; color: var(--ink-soft); font-size: 0.92rem; font-weight: 500; }
+    .nav-links a:hover { color: var(--ink); }
+    .nav-cta { font-size: 0.88rem !important; padding: 9px 18px; background: var(--teal); color: #fff !important; border-radius: 999px; }
+    .nav-cta:hover { background: var(--teal-deep); }
+    @media (max-width: 640px) { .nav-links li.hide-m { display: none; } }
+
+    /* Hero */
+    .hero { padding: 64px 0 56px; }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px; align-items: center;
+    }
+    .hero h1 em { font-style: italic; color: var(--teal); }
+    .hero .sub { color: var(--ink-soft); font-size: 1.1rem; margin: 18px 0 28px; max-width: 34em; }
+    .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+    .price-tag { font-size: 0.95rem; color: var(--ink-soft); }
+    .price-tag strong { color: var(--ink); font-size: 1.25rem; font-weight: 600; }
+    .hero-note { margin-top: 14px; font-size: 0.85rem; color: var(--ink-soft); }
+
+    .mockup {
+      background: var(--paper-raised);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: 0 24px 48px -24px rgba(30, 38, 34, 0.25);
+      transform: rotate(1.2deg);
+    }
+    .mockup img { border-radius: 8px; aspect-ratio: 4 / 5; object-fit: cover; }
+    .mockup .fallback {
+      aspect-ratio: 4 / 5; border-radius: 8px;
+      background: var(--teal-tint);
+      border: 1.5px dashed #a8c7bf;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 8px; color: var(--teal-deep); font-size: 0.85rem; text-align: center; padding: 16px;
+    }
+    .mockup .fallback svg { width: 40px; height: 40px; }
+    @media (max-width: 860px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .mockup { max-width: 340px; transform: rotate(0deg); }
+    }
+
+    /* Proof strip */
+    .proof { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 0; }
+    .proof-row {
+      display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; padding: 20px 0;
+    }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 0.88rem; font-weight: 500; color: var(--ink-soft);
+      background: var(--paper-raised); border: 1px solid var(--line);
+      padding: 8px 16px; border-radius: 999px;
+    }
+    .badge svg { width: 15px; height: 15px; flex: none; }
+
+    /* What's inside */
+    .inside-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px;
+    }
+    .card {
+      background: var(--paper-raised);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+    .card .num {
+      font-family: 'Fraunces', serif; font-size: 0.95rem; font-weight: 600;
+      color: var(--teal); margin-bottom: 8px; display: block;
+    }
+    .card h3 { font-size: 1.12rem; margin-bottom: 6px; }
+    .card p { font-size: 0.92rem; color: var(--ink-soft); }
+    .card.wide { grid-column: span 2; display: flex; align-items: center; gap: 22px; background: var(--teal); border-color: var(--teal); color: #fff; }
+    .card.wide h3 { color: #fff; }
+    .card.wide .num { color: #9fd3c8; }
+    .card.wide p { color: #d5e9e3; }
+    .card.wide .cta-line { margin-left: auto; flex: none; }
+    @media (max-width: 860px) { .inside-grid { grid-template-columns: 1fr 1fr; } .card.wide { grid-column: span 2; flex-wrap: wrap; } }
+    @media (max-width: 560px) { .inside-grid { grid-template-columns: 1fr; } .card.wide { grid-column: span 1; } }
+
+    /* How it works */
+    .how { background: #efe8db; }
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; counter-reset: step; }
+    .step { position: relative; padding-top: 18px; border-top: 2px solid var(--ink); }
+    .step::before {
+      counter-increment: step; content: "0" counter(step);
+      font-family: 'Fraunces', serif; font-size: 2rem; font-weight: 600; color: var(--teal);
+      display: block; margin-bottom: 10px;
+    }
+    .step h3 { font-size: 1.15rem; margin-bottom: 6px; }
+    .step p { font-size: 0.94rem; color: var(--ink-soft); }
+    @media (max-width: 720px) { .steps { grid-template-columns: 1fr; gap: 24px; } }
+
+    /* FAQ */
+    .faq-list { max-width: 720px; }
+    .faq-list details {
+      background: var(--paper-raised);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      margin-bottom: 12px;
+    }
+    .faq-list summary {
+      cursor: pointer; padding: 18px 22px; font-weight: 600; font-size: 1rem;
+      list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px;
+    }
+    .faq-list summary::-webkit-details-marker { display: none; }
+    .faq-list summary::after { content: "+"; font-family: 'Fraunces', serif; font-size: 1.4rem; color: var(--teal); flex: none; }
+    .faq-list details[open] summary::after { content: "−"; }
+    .faq-list details p { padding: 0 22px 18px; color: var(--ink-soft); font-size: 0.95rem; }
+
+    /* Buy */
+    .buy-panel {
+      background: var(--teal); color: #fff; border-radius: 20px;
+      padding: 56px 40px; text-align: center;
+    }
+    .buy-panel h2 { color: #fff; }
+    .buy-panel .price { font-family: 'Fraunces', serif; font-size: 3rem; font-weight: 600; margin: 16px 0 6px; }
+    .buy-panel .price-sub { color: #c4e0d9; font-size: 0.95rem; margin-bottom: 28px; }
+    .buy-panel .btn { background: #fff; color: var(--teal-deep); }
+    .buy-panel .btn:hover { background: #e8f2ee; transform: translateY(-1px); }
+    .buy-panel .small { margin-top: 16px; font-size: 0.82rem; color: #b7d8d0; }
+
+    /* Footer */
+    footer { border-top: 1px solid var(--line); padding: 36px 0 44px; }
+    .foot { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; align-items: baseline; }
+    .foot p { font-size: 0.85rem; color: var(--ink-soft); }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .btn { transition: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">New Year <span>Reset Kit</span> 2027</a>
+      <ul class="nav-links">
+        <li class="hide-m"><a href="#inside">What's inside</a></li>
+        <li class="hide-m"><a href="#how">How it works</a></li>
+        <li class="hide-m"><a href="#faq">FAQ</a></li>
+        <li><a class="nav-cta" href="#buy">Get the Kit — $9</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="kicker">Printable Planner Bundle · PDF</p>
+          <h1>Make 2027 the year that <em>actually happens.</em></h1>
+          <p class="sub">The New Year Reset Kit is a set of beautifully simple, printable planners that take you from "this year will be different" to a written 90-day plan you'll actually follow. No apps. No subscriptions. Just paper and a pen.</p>
+          <div class="hero-ctas">
+            <a class="btn" href="#buy">Get the Kit</a>
+            <span class="price-tag"><strong>$9</strong> · one-time</span>
+          </div>
+          <p class="hero-note">Instant PDF download · 9 planners + workbooks · A4 &amp; US Letter</p>
+        </div>
+        <div class="mockup" aria-label="Product mockup placeholder">
+          <img src="assets/cover.png" alt="New Year Reset Kit 2027 — cover mockup" onerror="this.outerHTML='<div class=\'fallback\'><svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'1.5\'><path d=\'M4 4h16v16H4z\'/><path d=\'M8 9h8M8 13h8M8 17h5\'/></svg><span>Cover mockup goes here<br>(assets/cover.png)</span></div>';">
+        </div>
+      </div>
+    </section>
+
+    <!-- Social proof strip placeholder -->
+    <div class="proof">
+      <div class="wrap proof-row">
+        <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H12L13 2z"/></svg>Instant download</span>
+        <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V3h12v6M6 18h12v3H6zM6 9h12v9H6z"/></svg>Print at home</span>
+        <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="15" height="14" rx="1"/><path d="M18 9h3v6h-3"/></svg>A4 &amp; US Letter</span>
+      </div>
+    </div>
+
+    <!-- What's inside -->
+    <section id="inside">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">What's inside</p>
+          <h2>Nine printables that turn a resolution into a plan.</h2>
+          <p>Everything in the kit works together — start with the vision workbook, narrow it into goals, then run your life off the daily and weekly pages.</p>
+        </div>
+        <div class="inside-grid">
+          <div class="card"><span class="num">01</span><h3>2027 Vision Workbook</h3><p>Reflect on the year behind you and write the story of the year you want — in your own words, on paper.</p></div>
+          <div class="card"><span class="num">02</span><h3>Goal Setting Worksheets</h3><p>Turn vague hopes into 3–5 concrete goals with clear definitions of "done" for each one.</p></div>
+          <div class="card"><span class="num">03</span><h3>90-Day Plan</h3><p>Break each goal into a 90-day sprint with monthly milestones and weekly actions.</p></div>
+          <div class="card"><span class="num">04</span><h3>January Habit Tracker</h3><p>A full month of check-off boxes for up to six habits — the gentlest possible start.</p></div>
+          <div class="card"><span class="num">05</span><h3>Low-Spend January Challenge</h3><p>A 31-day challenge calendar to reset your spending after the holidays, with rules you set yourself.</p></div>
+          <div class="card"><span class="num">06</span><h3>Weekly Planner</h3><p>One page per week: top three priorities, schedule, and a Sunday review prompt.</p></div>
+          <div class="card"><span class="num">07</span><h3>Daily Planner</h3><p>Undated daily pages with time blocks, a to-do list, and a one-line "today went well" note.</p></div>
+          <div class="card"><span class="num">08</span><h3>Year at a Glance</h3><p>All twelve months of 2027 on a single page — birthdays, deadlines and big trips at a glance.</p></div>
+          <div class="card wide">
+            <div>
+              <span class="num">09 · Everything</span>
+              <h3>All of it, for less than a takeout lunch.</h3>
+              <p>9 printable PDFs, 40+ pages, yours forever after one download.</p>
+            </div>
+            <span class="cta-line"><a class="btn" href="#buy">Get the Kit — $9</a></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how" class="how">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">How it works</p>
+          <h2>From checkout to printed pages in five minutes.</h2>
+        </div>
+        <div class="steps">
+          <div class="step"><h3>Buy the Kit</h3><p>One payment of $9 through a secure checkout. No account or subscription required.</p></div>
+          <div class="step"><h3>Download instantly</h3><p>You get a download link on-screen and by email right away — one PDF bundle, yours to keep forever.</p></div>
+          <div class="step"><h3>Print at home</h3><p>Every page comes in A4 and US Letter. Print on any home printer, or take the file to a print shop.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">FAQ</p>
+          <h2>Questions, answered.</h2>
+        </div>
+        <div class="faq-list">
+          <details open>
+            <summary>What exactly do I get?</summary>
+            <p>One PDF bundle containing 9 printable planners and workbooks (40+ pages): the 2027 Vision Workbook, Goal Setting worksheets, a 90-Day Plan, the January Habit Tracker, the Low-Spend January Challenge, Weekly and Daily Planners, and a Year at a Glance page. Every page is included in both A4 and US Letter sizes.</p>
+          </details>
+          <details>
+            <summary>Can I print it on any printer?</summary>
+            <p>Yes. The files are standard PDFs sized for A4 and US Letter paper, so they work on any home inkjet or laser printer, in black and white or color. You can also email the file to a local print shop if you'd rather have it professionally printed.</p>
+          </details>
+          <details>
+            <summary>What's your refund policy?</summary>
+            <p>If the kit isn't what you expected, email us within 14 days of purchase and we'll refund you in full — no forms, no hard feelings. Digital goods are refundable here because we'd rather you be happy than hold $9.</p>
+          </details>
+          <details>
+            <summary>Is this a physical item that gets shipped?</summary>
+            <p>No. The New Year Reset Kit is 100% digital — a PDF you download and print yourself. Nothing is mailed to you, which is why you get it instantly and why it costs $9 instead of $39.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Buy -->
+    <section id="buy">
+      <div class="wrap">
+        <div class="buy-panel">
+          <p class="kicker" style="color:#9fd3c8">Ready when you are</p>
+          <h2>The New Year Reset Kit 2027</h2>
+          <p class="price">$9</p>
+          <p class="price-sub">One-time payment · Instant PDF download · A4 &amp; US Letter</p>
+          <a class="btn" href="#checkout-placeholder">Get the Kit</a>
+          <p class="small">Secure checkout placeholder — connect your payment link (Stripe, Gumroad, Lemon Squeezy…) before launch. 14-day money-back guarantee.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <p><strong>New Year Reset Kit 2027</strong> — Printable planner PDF bundle</p>
+      <p>Questions? <a href="mailto:hello@example.com">hello@example.com</a></p>
+      <p>© 2026 Your Name. All rights reserved. Digital product — no physical shipping.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
